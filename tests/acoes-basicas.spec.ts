@@ -44,6 +44,7 @@ test.only('Ações básicas 2', async ({ page }) => {
    const imgInfo2 = img2.locator('.figcaption');
    const imgInfo3 = img3.locator('.figcaption');
 
+    await page.pause(); // pausa no inspector / npx playwright test —debug
     await img1.hover(); // função hover = passa o mouse sobre o elemento
 
     await expect(imgInfo1).toBeVisible(); // função toBeVisible = verifica se o elemento está visível
